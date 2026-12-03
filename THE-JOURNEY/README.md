@@ -20,9 +20,7 @@ Esta página é a porta de entrada. A história completa está dividida em capí
 
 **26 de maio de 2026** — ficou expressa a intenção de **aplicar no laboratório o que aprendia**. Uma frase simples, mas que mudou o tipo de perguntas: «E se eu montar isto? E se provocar um evento? Como sei que foi detetado? E como demonstro a correção?»
 
-**4 de julho de 2026** — em conversas sobre ferramentas de documentação e infraestrutura, emergiu o nome **NEXUS**. Uma resposta que merece ser preservada na nossa memória editorial: «AlfCyberCop & Nexus. Comprado.» *(citação histórica a confrontar com a conversa original antes de publicação definitiva)*.
-
-**5 de julho de 2026** — ficou registada a frase «Agora estou em PLUS.» Não é uma prova da data de adesão, mas é um marco verificável na forma como a colaboração com IA passou a acompanhar o trabalho. Naquela fase, a continuidade de memória ainda era limitada: muitas ideias tinham de ser reconstruídas entre conversas. Esse esforço também faz parte da história.
+**4 de julho de 2026** — em conversas sobre ferramentas de documentação e infraestrutura, emergiu o nome **NEXUS** para a colaboração com IA. Naquela fase, a continuidade de memória ainda era limitada: muitas ideias tinham de ser reconstruídas entre conversas. Esse esforço também faz parte da história.
 
 Depois veio a necessidade inevitável: **construir algo que existisse fora da conversa**.
 
