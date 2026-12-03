@@ -8,6 +8,6 @@ No início, a colaboração com IA era também uma experiência. O nome NEXUS su
 
 O primeiro investimento não foi em hardware novo. Foi em curiosidade organizada, tempo e repetição. Depois vieram as máquinas.
 
-**Arquivo a confirmar:** citação de maio, conversa de 4 de julho, referência de 5 de julho ao Plus. A ausência de memória persistente na fase inicial é parte do contexto, não uma funcionalidade que existia nessa altura.
+**Arquivo a confirmar:** citação de maio e conversa de 4 de julho. A ausência de memória persistente na fase inicial é parte do contexto, não uma funcionalidade que existia nessa altura.
 
 **Próximo capítulo:** [Quando a ideia se tornou infraestrutura](02-first-lab.md).
