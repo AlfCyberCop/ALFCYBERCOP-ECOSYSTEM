@@ -6,8 +6,7 @@
 |---|---|---|
 | **24 mar. 2026** | `ALF-CYBERCOP` já era usado como identidade técnica no terminal. A origem exata do nome pode ser anterior. | Referência histórica recuperada; original a anexar |
 | **26 maio 2026** | «Quero aplicar em LAB o que aprendi.» O objetivo já não era somente estudar, mas testar. | Citação recuperada; original a validar |
-| **04 jul. 2026** | Surge **NEXUS** como nome de colaboração; «AlfCyberCop & Nexus. Comprado.» | Citação recuperada; original a validar |
-| **05 jul. 2026** | «Agora estou em PLUS.» Marco de utilização paga documentada, **não data confirmada da primeira subscrição**. | Conversa datada; fatura não verificada |
+| **04 jul. 2026** | Surge **NEXUS** como nome de colaboração. | Conversa histórica; original a validar |
 | **03 ago. 2026** | **NEXUS-CORE / NEXUS-LAB** toma forma como organização de projetos e laboratório. | Conversas históricas; cruzar commits |
 | **06–13 ago. 2026** | Construção inicial do servidor Ubuntu e serviços: Linux, SSH, Cockpit, Nginx, PostgreSQL; virtualização. | Conversas técnicas; outputs e commits a anexar |
 | **06–07 ago. 2026** | Escolha do nome **NEXI**, seguida da beta Windows. | Histórico de protótipo; código a rever |
@@ -25,8 +24,6 @@
 
 ## O que ainda não vamos datar
 
-- Registo sugerido numa entidade ou plataforma norte-americana ligada à cibersegurança: **a entidade, a data e o significado do registo ainda não estão comprovados**.
-- Data exata de subscrição paga do ChatGPT: conhecemos uma **confirmação de uso em 05/07/2026**, não o primeiro recibo.
 - Data do primeiro website efetivamente concluído: a disponibilidade HTTPS precedeu a conclusão editorial do site.
 
 ## Como fechar uma entrada
