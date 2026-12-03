@@ -10,7 +10,7 @@
 - Controlos e métodos: SSH, UFW, Fail2ban, Auditd, logs, Tripwire, isolamento de serviços, validações, backups e recuperação.
 - Troubleshooting real: GPG, mistura de includes/plugins Lynis, conflito com `lynis.timer`, regressões intermédias, rsyslog, AppArmor, Fail2ban, testes e revalidações.
 
-**Fonte existente:** documentação de hardening já produzida. O URL exato do repositório independente será ligado **após verificação** em [INTEGRATIONS/LINK-REGISTRY.md](../INTEGRATIONS/LINK-REGISTRY.md). O código do hardening **não é duplicado** aqui.
+**Estudo de caso completo e evidência sanitizada:** [NEXUS-LAB-HARDENING](https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING). O conteúdo **não é duplicado** aqui.
 
 ## Flint 2 — o outro lado
 

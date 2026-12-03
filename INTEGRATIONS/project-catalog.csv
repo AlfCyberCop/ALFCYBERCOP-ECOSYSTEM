@@ -1,9 +1,12 @@
 project,area,status,public_repo_url,canonical_doc
 NEXUS-LAB,infrastructure,active,,PROJECTS/NEXUS-LAB.md
-Linux Hardening,security-engineering,documented,,PROJECTS/HARDENING-FLINT2.md
+Linux Hardening,security-engineering,documented,https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING,PROJECTS/HARDENING-FLINT2.md
 Flint 2,network-security,troubleshooting,,PROJECTS/HARDENING-FLINT2.md
 Wazuh Suricata,security-monitoring,partial-validation,,PROJECTS/WAZUH-SURICATA.md
+NEXUS-MOBILE,incident-response,closed-documented,https://github.com/AlfCyberCop/NEXUS-MOBILE,PROJECTS/NEXUS-MOBILE.md
 NEXUS-HARDENER,security-engineering,planned,,PROJECTS/NEXUS-HARDENER.md
 NEXI,local-ai,prototype,,PROJECTS/NEXI.md
 NEXUS-WEBSEC,appsec,in-development,,PROJECTS/NEXUS-WEBSEC.md
+NEXUS-CUP,application,v1.0,https://github.com/AlfCyberCop/NEXUS-CUP,PROJECTS/README.md
+Academia_Ciber,application,v0.0.1,https://github.com/AlfCyberCop/Academia_Ciber,PROJECTS/README.md
 ALFCYBERCOP.PT,website,in-development,,PROJECTS/WEBSITE.md

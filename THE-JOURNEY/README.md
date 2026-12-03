@@ -12,7 +12,7 @@ Dessa vontade nasceu um laboratório próprio. Primeiro uma ideia. Depois máqui
 
 Esta página é a porta de entrada. A história completa está dividida em capítulos; as configurações, relatórios, testes e evidências ficam ligados a cada episódio.
 
-**[Percorrer a timeline](TIMELINE.md) · [Ver o roadmap](ROADMAP.md) · [Consultar as evidências](EVIDENCE-REGISTER.md)**
+**[Percorrer a timeline](TIMELINE.md) · [Ver o roadmap](ROADMAP.md) · [Consultar as evidências](../EVIDENCE/EVIDENCE-REGISTER.md)**
 
 ---
 

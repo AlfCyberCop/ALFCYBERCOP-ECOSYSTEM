@@ -4,7 +4,7 @@ O domínio e o website não são um acessório: são a interface pública da ide
 
 ## Marcos a documentar
 
-- Outubro de 2026: compra do domínio referida no histórico; documento de aquisição a confirmar.
+- Outubro de 2026: registo do domínio.
 - Novembro de 2026: Nginx, TLS e acesso HTTPS; não confundir **serviço online** com **site profissional concluído**.
 
 ## Integração com GitHub

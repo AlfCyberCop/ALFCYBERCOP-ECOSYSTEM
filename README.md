@@ -8,7 +8,19 @@
 
 Este não é um catálogo de software. É o registo da construção de um ecossistema de cibersegurança liderado por **ALFCYBERCOP**, onde uma carreira em sistemas, desenvolvimento e operações se encontra com a investigação prática em segurança. A nossa história inclui decisões acertadas, erros, regressões, noites de troubleshooting e perguntas que ainda não têm resposta.
 
-> **Estado deste repositório:** preparação editorial e técnica; não equivale a declarar todos os sistemas e integrações em produção.
+> **Estado:** documentação viva. Cada projeto indica o que está **feito, testado, documentado ou apenas planeado**.
+
+## Resultados verificáveis
+
+| Resultado | Onde está a prova |
+|---|---|
+| **Hardening Linux:** Ubuntu 22.04 de 59/100 para **97/100** no Lynis, 0 avisos, regressões investigadas e corrigidas | [NEXUS-LAB-HARDENING](https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING) |
+| **Resposta a incidentes móvel:** malware Android com cadeia de *sideload*, `AccessibilityService` abusivo, evidência preservada e remediação validada | [NEXUS-MOBILE · IR-001](https://github.com/AlfCyberCop/NEXUS-MOBILE) |
+| **Deteção:** Suricata 8.0.8 (53 603 regras) integrado no Wazuh, validação ponta a ponta 4/4 eventos | [Wazuh + Suricata](PROJECTS/WAZUH-SURICATA.md) |
+| **Segurança aplicacional:** labs próprios de SSTI, SSRF e desserialização insegura | [NEXUS-WEBSEC](PROJECTS/NEXUS-WEBSEC.md) |
+| **Aplicações com RBAC e auditoria:** Node.js + PostgreSQL | [NEXUS-CUP](https://github.com/AlfCyberCop/NEXUS-CUP) · [Academia_Ciber](https://github.com/AlfCyberCop/Academia_Ciber) |
+
+> **In English:** security portfolio of André Ferreira (AlfCyberCop), ~28 years in enterprise IT/production systems, now specialising in SOC, detection engineering and incident response. Start with the [Linux hardening case study](https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING) and the [Android incident response report](https://github.com/AlfCyberCop/NEXUS-MOBILE).
 
 ## Entra por onde quiseres
 
@@ -38,12 +50,6 @@ flowchart LR
 
 [Timeline completa](THE-JOURNEY/TIMELINE.md) · [Roadmap técnico](ROADMAP.md) · [Registo de evidências](EVIDENCE/EVIDENCE-REGISTER.md)
 
-## O trabalho invisível
-
-![Estimativa histórica de esforço por área de trabalho](THE-JOURNEY/assets/hours-estimate.svg)
-
-**355–645 horas**: intervalo de esforço reconstruído de conversas, **não horas cronometradas**. As categorias podem sobrepor-se e os valores não devem ser usados como total de trabalho comprovado. [Metodologia](THE-JOURNEY/effort-method.md).
-
 ## Um exemplo de como pensamos
 
 **O Wi-Fi do Flint 2 ficou pior em algumas divisões.** Não vamos apagar esse episódio. O servidor podia estar mais protegido e, simultaneamente, a experiência de rede da casa ter piorado. O que interessa é medir, diagnosticar, comparar opções e voltar a testar, sem fazer depender a Internet doméstica de uma VM Kali que pode estar desligada.
@@ -65,4 +71,4 @@ flowchart LR
 3. Não copiar relatórios académicos integrais nem códigos vulneráveis sem revisão e contextualização.
 4. A história explica **porquê**; os projetos descrevem **como**; as evidências demonstram **o que aconteceu**.
 
-**Começar:** [THE JOURNEY](THE-JOURNEY/README.md) · [Catálogo de projetos](PROJECTS/README.md) · [Guia de instalação no Windows](docs/INSTALAR-EM-E.md)
+**Começar:** [Catálogo de projetos](PROJECTS/README.md) · [THE JOURNEY](THE-JOURNEY/README.md) · [Registo de evidências](EVIDENCE/EVIDENCE-REGISTER.md)

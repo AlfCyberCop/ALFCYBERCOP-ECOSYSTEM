@@ -28,4 +28,4 @@
 
 ## Como fechar uma entrada
 
-Cada marco da tabela pode ser promovido para **verificado** quando tem: conversa/ficheiro/log/commit original identificado, data e timezone, contexto, resultado, limitações e, quando aplicável, evidência pública sanitizada. Ver [registo de evidências](EVIDENCE-REGISTER.md).
+Cada marco da tabela pode ser promovido para **verificado** quando tem: conversa/ficheiro/log/commit original identificado, data e timezone, contexto, resultado, limitações e, quando aplicável, evidência pública sanitizada. Ver [registo de evidências](../EVIDENCE/EVIDENCE-REGISTER.md).

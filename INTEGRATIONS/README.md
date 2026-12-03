@@ -29,7 +29,7 @@ flowchart TD
 ## Política de ligações
 
 - Não inventar links para repositórios só porque conhecemos o título.
-- O Hardening já tem trabalho próprio; manter documentação original e relacioná-la com a história por link **após confirmar URL**.
+- O Hardening tem repositório próprio ([NEXUS-LAB-HARDENING](https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING)); a história liga-lhe, não o duplica.
 - Não copiar ficheiros secretos/privados para este repositório.
 - Novos projetos têm de indicar `estado`, `prova`, `limite` e `próxima validação`.
 

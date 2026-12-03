@@ -1,12 +1,17 @@
 # Registo de ligações verificadas
 
+Verificado a 03/12/2026.
+
 | Destino | Endereço | Estado |
 |---|---|---|
-| Perfil GitHub | https://github.com/AlfCyberCop | Identidade da conta confirmada |
-| Website | https://www.alfcybercop.pt | URL fornecido pelo autor; funcionamento atual não testado aqui |
-| Repositório Hardening | **por confirmar** | Não inventar o nome nem o URL |
-| Repositório NEXI | **por confirmar** | Não criar ligação fictícia |
-| Repositório NEXUS-WEBSEC | **por confirmar** | Não criar ligação fictícia |
-| ALFCYBERCOP-ECOSYSTEM remoto | **a criar** | A estrutura local não implica GitHub publicado |
+| Perfil GitHub | https://github.com/AlfCyberCop | Confirmado |
+| Website | https://www.alfcybercop.pt | Confirmado (HTTPS ativo) |
+| ALFCYBERCOP-ECOSYSTEM | https://github.com/AlfCyberCop/ALFCYBERCOP-ECOSYSTEM | Público |
+| Hardening | https://github.com/AlfCyberCop/NEXUS-LAB-HARDENING | Público |
+| NEXUS-MOBILE (IR) | https://github.com/AlfCyberCop/NEXUS-MOBILE | Público |
+| NEXUS-CUP | https://github.com/AlfCyberCop/NEXUS-CUP | Público |
+| Academia_Ciber | https://github.com/AlfCyberCop/Academia_Ciber | Público |
+| NEXI | — | Sem repositório público |
+| NEXUS-WEBSEC | — | Sem repositório público; labs servidos em alfcybercop.pt |
 
-**Como validar:** conferir o endereço no navegador/autenticação GitHub e guardar a ligação na ficha do projeto antes de a publicar.
+**Regra:** só se acrescenta um link depois de confirmado no GitHub ou no browser.
